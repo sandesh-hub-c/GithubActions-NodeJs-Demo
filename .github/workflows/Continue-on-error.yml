@@ -1,4 +1,4 @@
-name: CI for Node.Js
+name: Continue-on-error
 on:
     push:
         branches:
